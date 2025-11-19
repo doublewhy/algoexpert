@@ -1,0 +1,12 @@
+# Core dependencies
+torch>=2.0.0
+transformers>=4.30.0
+tqdm>=4.65.0
+
+# Optional dependencies for PyRIT integration
+# pyrit>=0.1.0  # Uncomment when using with PyRIT
+
+# Development dependencies
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
